@@ -1,0 +1,456 @@
+schema_name: switches_flatfile_complete_config
+version: 2025-09-29.1
+product_type: switches
+applies_to:
+- all
+generated_at: '2025-09-29T00:00:00Z'
+description: "Complete configuration for Switches product flatfile filling - includes required fields, template values, and size-weight rules"
+required_fields:
+- lower_temperature_rating
+- lower_temperature_rating_unit_of_measure
+- material_type1
+- material_type2
+- material_type3
+- material_type4
+- specification_met
+- upper_temperature_rating
+- upper_temperature_rating_unit_of_measure
+- light_source_type
+- maximum_load_current
+- current_rating
+- nominal_voltage
+- maximum_storage_temperature
+- temperature_range_unit_of_measure
+- number_of_poles
+- current_rating_unit_of_measure
+- nominal_voltage_unit_of_measure
+- temperature_range_base
+- operating_temperature
+- connector_type1
+- operating_voltage_unit_of_measure
+- mounting_type
+- number_of_boxes
+- maximum_load_current_unit_of_measure
+- operating_voltage
+- included_components
+- maximum_current_unit_of_measure
+- operation_mode
+- maximum_storage_temperature_unit_of_measure
+- number_of_positions
+- input_current
+- input_current_unit_of_measure
+- minimum_voltage
+- contact_plating_material_type
+- current_type
+- input_voltage_unit_of_measure
+- maximum_operating_voltage
+- terminal_type
+- contact_material_type
+- switch_type
+- jacket_color
+- circuit_type
+- contact_type
+- country_of_origin
+- batteries_required
+- supplier_declared_dg_hz_regulation1
+- fulfillment_availability#1.fulfillment_channel_code
+fields:
+- name: lower_temperature_rating
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: lower_temperature_rating_unit_of_measure
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: material_type1
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: material_type2
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: material_type3
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: material_type4
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: specification_met
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: upper_temperature_rating
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: upper_temperature_rating_unit_of_measure
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: light_source_type
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: maximum_load_current
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: current_rating
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: nominal_voltage
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: maximum_storage_temperature
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: temperature_range_unit_of_measure
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: number_of_poles
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: current_rating_unit_of_measure
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: nominal_voltage_unit_of_measure
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: temperature_range_base
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: operating_temperature
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: connector_type1
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: operating_voltage_unit_of_measure
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: mounting_type
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: number_of_boxes
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: maximum_load_current_unit_of_measure
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: operating_voltage
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: included_components
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: maximum_current_unit_of_measure
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: operation_mode
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: maximum_storage_temperature_unit_of_measure
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: number_of_positions
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: input_current
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: input_current_unit_of_measure
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: minimum_voltage
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: contact_plating_material_type
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: current_type
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: input_voltage_unit_of_measure
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: maximum_operating_voltage
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: terminal_type
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: contact_material_type
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: switch_type
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: jacket_color
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: circuit_type
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: contact_type
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: country_of_origin
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: batteries_required
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: supplier_declared_dg_hz_regulation1
+  required: true
+  applies_to:
+  - switches
+  - all
+- name: fulfillment_availability#1.fulfillment_channel_code
+  required: true
+  applies_to:
+  - switches
+  - all
+template_values:
+  lower_temperature_rating: '-40'
+  lower_temperature_rating_unit_of_measure: C
+  material_type1: ABS
+  material_type2: Copper
+  material_type3: Stainless Steel
+  material_type4: Plastic
+  specification_met: CE
+  upper_temperature_rating: '100'
+  upper_temperature_rating_unit_of_measure: C
+  light_source_type: LED
+  maximum_load_current: '5'
+  current_rating: '1'
+  nominal_voltage: '1.5'
+  maximum_storage_temperature: '50'
+  temperature_range_unit_of_measure: C
+  number_of_poles: '2'
+  current_rating_unit_of_measure: Amps
+  nominal_voltage_unit_of_measure: Volts
+  temperature_range_base: -20~50
+  operating_temperature: '50'
+  connector_type1: Plug In
+  operating_voltage_unit_of_measure: Volts
+  mounting_type: PCB Mount
+  number_of_boxes: '1'
+  maximum_load_current_unit_of_measure: A
+  operating_voltage: '1.5'
+  included_components: Swicthes and 1 Puller
+  maximum_current_unit_of_measure: A
+  operation_mode: ON-OFF
+  maximum_storage_temperature_unit_of_measure: C
+  number_of_positions: '2'
+  input_current: '0.1'
+  input_current_unit_of_measure: Amps
+  minimum_voltage: '5'
+  contact_plating_material_type: Gold
+  current_type: '0.2'
+  input_voltage_unit_of_measure: Volts
+  maximum_operating_voltage: '5'
+  terminal_type: Pin
+  contact_material_type: Gold
+  switch_type: Push Button Switch
+  jacket_color: ''
+  circuit_type: 2-way
+  contact_type: Normally Open
+  country_of_origin: China
+  batteries_required: 'No'
+  supplier_declared_dg_hz_regulation1: Not Applicable
+  fulfillment_availability#1.fulfillment_channel_code: AMAZON_NA
+
+# Size and Weight Template Rules
+# Rule 1: For Size/Size Map containing numbers 10 or 12 -> use template_size_small
+# Rule 2: For Size/Size Map containing numbers 20, 30, or 32 -> use template_size_medium
+# Rule 3: For Size/Size Map containing numbers >60 and <90 -> use template_size_large
+# Rule 4: For Size/Size Map containing numbers 108, 109, or 110 -> use template_size_xlarge
+
+size_weight_rules:
+  - rule_id: "size_small"
+    description: "For Size/Size Map containing 10 or 12"
+    conditions:
+      size_contains: [10, 12]
+    template: "template_size_small"
+  
+  - rule_id: "size_medium" 
+    description: "For Size/Size Map containing 20, 30, or 32"
+    conditions:
+      size_contains: [20, 30, 32]
+    template: "template_size_medium"
+  
+  - rule_id: "size_large"
+    description: "For Size/Size Map containing numbers >60 and <90"
+    conditions:
+      size_range: 
+        min: 61
+        max: 89
+    template: "template_size_large"
+  
+  - rule_id: "size_xlarge"
+    description: "For Size/Size Map containing 108, 109, or 110"
+    conditions:
+      size_contains: [108, 109, 110]
+    template: "template_size_xlarge"
+
+# Template Values for Different Size Categories
+template_size_small:
+  # Row 1 data (for sizes 10, 12)
+  item_width: '2.4'
+  item_width_unit_of_measure: 'IN'
+  item_length: '2.4'
+  item_length_unit_of_measure: 'IN'
+  item_height: '0.79'
+  item_height_unit_of_measure: 'IN'
+  package_height: '0.79'
+  package_height_unit_of_measure: 'IN'
+  package_length: '2.4'
+  package_length_unit_of_measure: 'IN'
+  package_weight: '0.13'
+  package_weight_unit_of_measure: 'LB'
+  package_width: '2.4'
+  package_width_unit_of_measure: 'IN'
+  item_weight: '0.13'
+  item_weight_unit_of_measure: 'LB'
+
+template_size_medium:
+  # Row 2 data (for sizes 20, 30, 32)
+  item_width: '3.7'
+  item_width_unit_of_measure: 'IN'
+  item_length: '3.7'
+  item_length_unit_of_measure: 'IN'
+  item_height: '1.14'
+  item_height_unit_of_measure: 'IN'
+  package_height: '1.14'
+  package_height_unit_of_measure: 'IN'
+  package_length: '3.7'
+  package_length_unit_of_measure: 'IN'
+  package_weight: '0.19'
+  package_weight_unit_of_measure: 'LB'
+  package_width: '3.7'
+  package_width_unit_of_measure: 'IN'
+  item_weight: '0.19'
+  item_weight_unit_of_measure: 'LB'
+
+template_size_large:
+  # Row 3 data (for sizes >60 and <90)
+  item_width: '3.5'
+  item_width_unit_of_measure: 'IN'
+  item_length: '5'
+  item_length_unit_of_measure: 'IN'
+  item_height: '1.8'
+  item_height_unit_of_measure: 'IN'
+  package_height: '1.8'
+  package_height_unit_of_measure: 'IN'
+  package_length: '5'
+  package_length_unit_of_measure: 'IN'
+  package_weight: '0.3'
+  package_weight_unit_of_measure: 'LB'
+  package_width: '3.5'
+  package_width_unit_of_measure: 'IN'
+  item_weight: '0.3'
+  item_weight_unit_of_measure: 'LB'
+
+template_size_xlarge:
+  # Row 4 data (for sizes 108, 109, 110)
+  item_width: '4.5'
+  item_width_unit_of_measure: 'IN'
+  item_length: '6'
+  item_length_unit_of_measure: 'IN'
+  item_height: '2'
+  item_height_unit_of_measure: 'IN'
+  package_height: '2'
+  package_height_unit_of_measure: 'IN'
+  package_length: '6'
+  package_length_unit_of_measure: 'IN'
+  package_weight: '0.5'
+  package_weight_unit_of_measure: 'LB'
+  package_width: '4.5'
+  package_width_unit_of_measure: 'IN'
+  item_weight: '0.5'
+  item_weight_unit_of_measure: 'LB'
